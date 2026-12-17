@@ -5,7 +5,6 @@ PhD Student at Binghamton
 - **Quantum Networks**
 - **Cryptography**
 - **Cybersecurity**
-- **Optimization**
 ---
 Previous Education
 
